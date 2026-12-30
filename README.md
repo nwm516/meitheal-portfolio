@@ -4,8 +4,8 @@ A five-person software engineering project at University College Dublin (COMP416
 console application for a community time-bank, where members trade hours of help for credits. This page describes
 the system and **the parts I built**. The team repository is private; this write-up is my own.
 
-**Team:** Kris O'Shea (lead; console, wiring, CI), Jainam Patel (credits and ledger), Artem Lazarenko and Marie
-Vaubourdolle (engagements), Nicholas Miller (members and marketplace; test harness). Built with Java 21, Maven,
+**Team:** five members, each owning one area: the team lead (console, wiring, CI), credits and ledger,
+engagements (two members), and me (members and marketplace; the test harness). Built with Java 21, Maven,
 JUnit 5, GitHub Actions; developed with AI assistance (Claude Code, GitHub Copilot) under a disclosed,
 review-before-merge workflow.
 
